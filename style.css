@@ -95,10 +95,45 @@ a.card:hover { transform: translateY(-4px); border-color: var(--muted); }
 .card.duo:hover { border-color: var(--muted); }
 .card-links { display: flex; gap: 20px; }
 .card-links a:hover { text-decoration: underline; }
-.card.soon { grid-column: 1 / -1; border-style: dashed; border-color: var(--java); background: transparent; }
 .badge { align-self: flex-start; font-family: var(--mono); font-size: .72rem; padding: 3px 10px; border-radius: 999px; background: rgba(245, 162, 58, .14); color: var(--java); }
 
+.card.featured { grid-column: 1 / -1; border-color: rgba(245, 162, 58, .45); }
+.feats { margin: 0; padding-left: 18px; color: var(--muted); font-size: .93rem; display: grid; gap: 4px; }
+.feats li::marker { color: var(--teal); }
+.card.next { border-style: dashed; background: transparent; }
+.sub { font-family: var(--mono); font-size: .85rem; font-weight: 400; color: var(--muted); margin: 36px 0 12px; }
+.early { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.early li { border-bottom: 1px solid var(--line); }
+.early a { display: block; padding: 12px 2px; color: var(--muted); font-size: .95rem; }
+.early a strong { color: var(--text); font-weight: 500; }
+.early a:hover strong { color: var(--java); }
+
+/* agora */
+.now-box { border: 1px dashed var(--line); border-radius: var(--radius); padding: 14px 16px; }
+.now-box p { margin: 0 0 6px; font-size: .9rem; color: var(--muted); }
+.now-box p:last-child { margin: 0; }
+.now-label { font-family: var(--mono); font-size: .8rem !important; color: var(--teal) !important; }
+.now-next { font-family: var(--mono); font-size: .8rem; color: var(--java); }
+
+/* experiência */
+.xp { display: grid; grid-template-columns: .7fr 1.3fr; gap: 40px; }
+.xp-company h3 { margin: 0 0 6px; font-size: 1.3rem; }
+.xp-company p { margin: 0; color: var(--muted); font-family: var(--mono); font-size: .82rem; }
+.xp-roles { border-left: 2px solid var(--line); padding-left: 28px; display: grid; gap: 32px; }
+.role { position: relative; }
+.role::before { content: ""; position: absolute; left: -36px; top: 7px; width: 12px; height: 12px; border-radius: 50%; background: var(--bg); border: 2px solid var(--teal); }
+.role:first-child::before { background: var(--teal); }
+.role-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; margin-bottom: 10px; }
+.role-head h4 { margin: 0; font-size: 1.1rem; }
+.role-date { font-family: var(--mono); font-size: .8rem; color: var(--muted); }
+.role ul { margin: 0 0 14px; padding-left: 18px; color: var(--muted); display: grid; gap: 6px; }
+.role ul li::marker { color: var(--java); }
+.role strong { color: var(--text); font-weight: 500; }
+
 /* contato */
+.contact-lead { color: var(--muted); margin: -8px 0 22px; }
+.mail { color: var(--teal); border-bottom: 1px solid rgba(79, 209, 181, .35); }
+.mail:hover { border-color: var(--teal); }
 .contact { display: flex; flex-wrap: wrap; gap: 12px; }
 footer { padding: 36px 0 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; font-family: var(--mono); }
 
@@ -106,7 +141,8 @@ footer { padding: 36px 0 48px; border-top: 1px solid var(--line); color: var(--m
   .hero, .about { grid-template-columns: 1fr; }
   .hero { padding-top: 56px; }
   .grid { grid-template-columns: 1fr; }
-  nav { gap: 16px; }
+  .xp { grid-template-columns: 1fr; gap: 20px; }
+  nav { gap: 12px; font-size: .82rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
