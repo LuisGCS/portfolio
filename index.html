@@ -8,7 +8,9 @@
       name="description"
       content="Desenvolvedor backend na GOB Soluções, com Python, Node.js e APIs REST. Especializando em Java e Spring Boot."
     />
+    <meta name="author" content="Luis Guilherme Cardoso Santos" />
     <meta name="theme-color" content="#0e1116" />
+    <link rel="canonical" href="https://luisguilhermedev.vercel.app/" />
 
     <!-- Prévia do link no LinkedIn, WhatsApp e afins -->
     <meta property="og:type" content="website" />
@@ -36,6 +38,29 @@
     />
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="stylesheet" href="style.css" />
+
+    <!-- Dados para o Google entender de quem é o site -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Luis Guilherme Cardoso Santos",
+        "jobTitle": "Desenvolvedor Backend",
+        "url": "https://luisguilhermedev.vercel.app/",
+        "worksFor": { "@type": "Organization", "name": "GOB Soluções" },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Uberlândia",
+          "addressRegion": "MG",
+          "addressCountry": "BR"
+        },
+        "knowsAbout": ["Python", "Node.js", "APIs REST", "SQL", "PostgreSQL", "Java"],
+        "sameAs": [
+          "https://www.linkedin.com/in/luisguilhermedev",
+          "https://github.com/LuisGCS"
+        ]
+      }
+    </script>
   </head>
   <body>
     <header class="top">
@@ -62,6 +87,9 @@
           </p>
           <div class="btns">
             <a class="btn primary" href="#projetos">Ver projetos</a>
+            <a class="btn" href="curriculo-luis-guilherme.pdf" download
+              >Baixar currículo</a
+            >
             <a
               class="btn"
               href="https://github.com/LuisGCS"
@@ -126,6 +154,7 @@
                 ><i class="devicon-nodejs-plain colored"></i>Node.js</span
               >
               <span class="chip">APIs REST</span>
+              <span class="chip">SQL</span>
               <span class="chip"
                 ><i class="devicon-git-plain colored"></i>Git</span
               >
@@ -150,6 +179,9 @@
               <span class="chip"
                 ><i class="devicon-javascript-plain colored"></i
                 >JavaScript</span
+              >
+              <span class="chip"
+                ><i class="devicon-postgresql-plain colored"></i>PostgreSQL</span
               >
               <span class="chip"
                 ><i class="devicon-html5-plain colored"></i>HTML</span
@@ -251,7 +283,7 @@
               <p>
                 Jogo de corrida infinita no navegador, com sete mundos, quatro
                 dificuldades e placar online. O front é JavaScript puro, e o
-                placar é um pequeno backend:
+                placar é uma API em Node.js:
               </p>
               <ul class="feats">
                 <li>
@@ -267,6 +299,7 @@
               </ul>
               <div class="tags">
                 <span class="tag">JavaScript</span>
+                <span class="tag">Node.js</span>
                 <span class="tag">Serverless</span>
                 <span class="tag">PostgreSQL</span>
                 <span class="tag">Vercel</span>
@@ -299,7 +332,7 @@
               <p>
                 Meu primeiro projeto em Java. Valida CPF com ou sem pontuação,
                 recusa números repetidos e calcula os dígitos verificadores.
-                Coberto por testes automatizados com JUnit 5.
+                Coberto por 8 testes automatizados com JUnit 5.
               </p>
               <div class="tags">
                 <span class="tag">Java</span>
@@ -363,6 +396,9 @@
           <div class="contact">
             <a class="btn primary" href="mailto:luissantosdev45@gmail.com"
               >E-mail</a
+            >
+            <a class="btn" href="curriculo-luis-guilherme.pdf" download
+              >Baixar currículo</a
             >
             <a
               class="btn"
